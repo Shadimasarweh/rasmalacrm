@@ -1228,8 +1228,8 @@ export interface CalcContext {
 4. Feedback widget writes `lesson_feedback`.
 
 **Acceptance (LRN-S01 — `tests/e2e/sme/lrn-s01-collections-lesson.spec.ts`)**
-- [ ] With late receivables, the dashboard recommends a collections lesson (fixture content published in the test database); opening its action returns to the receivables view with the original filters and no data change.
-- [ ] Blueprint §6: a financial alert deep-links to the intended lesson and returns the user to the original action.
+- [x] With late receivables, the dashboard recommends a collections lesson (fixture content published in the test database); opening its action returns to the receivables view with the original filters and no data change.
+- [x] Blueprint §6: a financial alert deep-links to the intended lesson and returns the user to the original action.
 
 ### W3b-04 Jordan source register and rule versions
 
