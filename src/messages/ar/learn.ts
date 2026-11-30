@@ -24,7 +24,7 @@ const learn: Record<string, string> = {
   'level.beginner': 'مبتدئ',
   'level.intermediate': 'متوسط',
   'level.advanced': 'متقدّم',
-  'minutes': '{n} دقيقة',
+  'minutes': '{n, plural, one {دقيقة واحدة} two {دقيقتان} few {# دقائق} other {# دقيقة}}',
   'reviewedGuidance': 'إرشاد مراجَع',
   'completed': 'مكتمل',
   'inProgress': 'قيد التعلّم',

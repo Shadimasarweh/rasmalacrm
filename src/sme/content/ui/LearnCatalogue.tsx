@@ -95,7 +95,7 @@ export function LearnCatalogue() {
                   style={{ ...card, display: 'flex', flexDirection: 'column', gap: '8px', height: '100%', textDecoration: 'none', color: 'inherit' }}>
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
                     {item.content_items.level && <Chip>{T.t(`learn.level.${item.content_items.level}`)}</Chip>}
-                    {item.est_minutes && <Chip tone="info">{T.t('learn.minutes', { n: T.number(item.est_minutes) })}</Chip>}
+                    {item.est_minutes && <Chip tone="info">{T.t('learn.minutes', { n: item.est_minutes })}</Chip>}
                     {item.content_items.regulated && <Chip tone="info">{T.t('learn.reviewedGuidance')}</Chip>}
                     {done.has(item.item_id) ? <Chip tone="neutral">{T.t('learn.completed')}</Chip> : started.has(item.item_id) && <Chip tone="info">{T.t('learn.inProgress')}</Chip>}
                   </div>

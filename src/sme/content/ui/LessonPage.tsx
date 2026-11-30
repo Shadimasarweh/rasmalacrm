@@ -138,7 +138,7 @@ export function LessonPage() {
           <SmeGate permission="sme.learn.use">
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', alignItems: 'center', fontSize: '12px', color: 'var(--ds-text-muted)' }}>
               {load.data.item.level && <Chip>{T.t(`learn.level.${load.data.item.level}`)}</Chip>}
-              {version.est_minutes && <Chip tone="info">{T.t('learn.minutes', { n: T.number(version.est_minutes) })}</Chip>}
+              {version.est_minutes && <Chip tone="info">{T.t('learn.minutes', { n: version.est_minutes })}</Chip>}
               <span>{T.t('learn.publishedOn', { date: T.date(version.published_at) })}</span>
               {locale !== T.uiLocale && <Chip tone="warning">{T.t(`learn.showingIn.${locale}`)}</Chip>}
               {origin?.kind === 'action' && <Chip tone="info">{T.t('learn.link.fromAlert')}</Chip>}

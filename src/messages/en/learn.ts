@@ -24,7 +24,7 @@ const learn: Record<string, string> = {
   'level.beginner': 'Beginner',
   'level.intermediate': 'Intermediate',
   'level.advanced': 'Advanced',
-  'minutes': '{n} min',
+  'minutes': '{n, plural, other {# min}}',
   'reviewedGuidance': 'Reviewed guidance',
   'completed': 'Completed',
   'inProgress': 'In progress',
