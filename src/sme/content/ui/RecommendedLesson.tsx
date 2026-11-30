@@ -34,7 +34,7 @@ export function RecommendedLessonRow({ item, from, returnTo, compact = false }: 
       <p style={muted}>{T.t('learn.plan.because')} {reasons}</p>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
         {item.level && <Chip>{T.t(`learn.level.${item.level}`)}</Chip>}
-        {item.est_minutes && <Chip tone="info">{T.t('learn.minutes', { n: item.est_minutes })}</Chip>}
+        {item.est_minutes && <Chip tone="info">{T.t('learn.minutes', { n: T.number(item.est_minutes) })}</Chip>}
         {item.locale !== T.uiLocale && <Chip tone="warning">{T.t('learn.plan.otherLanguage', { language: T.t(`learn.plan.language.${item.locale}`) })}</Chip>}
       </div>
     </article>

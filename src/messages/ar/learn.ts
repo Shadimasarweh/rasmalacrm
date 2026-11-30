@@ -180,7 +180,7 @@ const learn: Record<string, string> = {
   'try.title': 'جرّبه على منشأتي',
   'try.description': 'يفتح {calculator} مع خيار استخدام أرقامك. لا يُحفظ أو يتغير شيء حتى تقرر.',
   'staff.links.title': 'الروابط',
-  'staff.links.description': 'وسوم الكفاءة تربط هذا الدرس بالتنبيهات، والحاسبات تظهر في "جرّبه على منشأتي".',
+  'staff.links.description': 'وسوم الكفاءة تربط هذا الدرس بالتنبيهات، والحاسبات تظهر في «جرّبه على منشأتي».',
   'staff.links.competency': 'وسوم الكفاءة (مفصولة بفواصل)',
   'staff.links.tools': 'الحاسبات',
   'staff.links.save': 'احفظ الروابط',
